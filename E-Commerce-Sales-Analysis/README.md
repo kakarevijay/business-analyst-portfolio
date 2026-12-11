@@ -1,0 +1,1 @@
+Analysed an e-commerce company's 20% sales decline over two months by studying sales, customer orders, product performance, complaints, returns and delivery delays. Created BRD, user stories and process flow diagrams to identify business problems and suggest improvements.
